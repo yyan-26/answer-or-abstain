@@ -1,0 +1,18 @@
+# model outputs and caches
+runs/
+*.safetensors
+*.bin
+__pycache__/
+.pytest_cache/
+slurm/*.out
+.env
+.DS_Store
+*.zip
+
+# third-party dataset content (TriviaQA / MMLU): regenerate with scripts/, do not commit
+data/raw/
+data/*.jsonl
+data/*.json
+eval_data/*.jsonl
+results/*.jsonl
+results/judge_cache.json
